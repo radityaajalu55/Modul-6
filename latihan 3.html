@@ -1,0 +1,107 @@
+<html>
+<head>
+    <title>Contoh Program JavaScript</title>
+</head>
+<body>
+
+<script>
+    function test() {
+        var val1 = prompt("Nilai I :");
+        var val2 = prompt("Nilai II :");
+
+        document.write("<br>" + val1 + " == " + val2 + "<br>");
+        document.write(val1 == val2);
+        document.write("<br>" + val1 + " != " + val2 + "<br>");
+        document.write(val1 != val2);
+        document.write("<br>" + val1 + " > " + val2 + "<br>");
+        document.write(val1 > val2);
+        document.write("<br>" + val1 + " < " + val2 + "<br>");
+        document.write(val1 < val2);
+    }
+</script>
+
+<input type="button" value="Relational" onclick="test()">
+
+</body>
+</html>
+
+<!--
+<html>
+<head>
+    <title>Contoh if-else</title>
+</head>
+<body>
+
+<script>
+    var nilai = prompt("Nilai (0-100): ", 0);
+    var hasil = "";
+
+    if (nilai >= 60) {
+        hasil = "Lulus";
+    } else {
+        hasil = "Tidak Lulus";
+    }
+
+    document.write("Hasil: " + hasil);
+</script>
+
+</body>
+</html>
+-->
+
+
+<!--
+<html>
+<head>
+    <title>Contoh Program JavaScript</title>
+</head>
+<body>
+
+<script>
+    function test() {
+        var val1 = window.prompt("Input Nilai (1-5):");
+
+        switch (val1) {
+            case "1":
+                document.write("Bilangan satu");
+                break;
+            case "2":
+                document.write("Bilangan dua");
+                break;
+            case "3":
+                document.write("Bilangan tiga");
+                break;
+            case "4":
+                document.write("Bilangan empat");
+                break;
+            case "5":
+                document.write("Bilangan lima");
+                break;
+            default:
+                document.write("Bilangan lainnya");
+        }
+    }
+</script>
+
+<input type="button" value="Switch" onclick="test()">
+
+</body>
+</html>
+-->
+
+<!--
+<html>
+<head>
+    <title>Contoh Program JavaScript</title>
+</head>
+<body>
+
+<script>
+    for (x = 0; x <= 10; x++) {
+        document.write(x + "<br>");
+    }
+</script>
+
+</body>
+</html>
+-->

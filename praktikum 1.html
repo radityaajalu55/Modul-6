@@ -1,0 +1,56 @@
+<html>
+<head>
+    <title>Kalkulator Sederhana</title>
+</head>
+<body>
+
+<h2>Kalkulator Sederhana</h2>
+<p>Bilangan 1:</p>
+<input type="number" id="bil1">
+<p>Bilangan 2:</p>
+<input type="number" id="bil2">
+
+    <p>
+         <input type="button" value="+" onclick="hitung('+')">
+        <input type="button" value="-" onclick="hitung('-')">
+        <input type="button" value="x" onclick="hitung('*')">
+        <input type="button" value="/" onclick="hitung('/')">
+    </p>
+
+<p>Hasil:</p>
+<input type="text" id="hasil" readonly>
+
+<script>
+    function hitung(operator) {
+        var bil1 = document.getElementById("bil1").value;
+        var bil2 = document.getElementById("bil2").value;
+
+        var angka1 = Number(bil1);
+        var angka2 = Number(bil2);
+        var hasil = 0;
+
+        if (bil1 == "" || bil2 == "") {
+            alert("Kedua bilangan harus diisi!");
+            return;
+        }
+        if (operator == "+") {
+            hasil = angka1 + angka2;
+        }
+        else if (operator == "-") {
+            hasil = angka1 - angka2;
+        }
+        else if (operator == "*") {
+            hasil = angka1 * angka2;
+        }
+        else if (operator == "/") {
+            if (angka2 == 0) {
+                alert("Bilangan tidak boleh dibagi nol!");
+                return;
+            }
+            hasil = angka1 / angka2;
+        }
+        document.getElementById("hasil").value = hasil;
+    }
+</script>
+</body>
+</html>
